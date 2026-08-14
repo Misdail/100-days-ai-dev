@@ -14,6 +14,7 @@ def main():
     # 3. 输出：打印结果
     print(message)
     print("加油，100天后见！")
+    print("第二课：Git 已上线！")
 
 if __name__ == "__main__":
     main()
