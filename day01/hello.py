@@ -16,7 +16,7 @@ def main():
     print("加油，100天后见！")
     print("第二课：Git 已上线！")
     print("第二课：修改文件1")
-          print("第三课：代码上云了"）
+    print("第三课：代码上云了"）
 
 if __name__ == "__main__":
     main()
