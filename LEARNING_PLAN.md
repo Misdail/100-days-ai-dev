@@ -132,6 +132,9 @@
 
 ## 进度追踪
 
+> 当前进度：**第 3 课已完成**（2026-08-25）—— 本地仓库已推上 GitHub，push/pull 闭环打通，远程仓库 [Misdail/100-days-ai-dev](https://github.com/Misdail/100-days-ai-dev)
+> 下一课：第 4 课 · 分支与合并
+
 - [ ] 阶段 1：地基加固（第 1-12 天）
 - [ ] 阶段 2：Vibe Coding（第 13-28 天）
 - [ ] 阶段 3：Web 产品（第 29-46 天）
